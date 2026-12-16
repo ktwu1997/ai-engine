@@ -605,9 +605,9 @@ async def eval_suite_import_csv(
             raise HTTPException(
                 status_code=400,
                 detail=(
-                "The CSV has no question column. Its first row must be a "
-                "header that includes question."
-            ),
+                    "The CSV has no question column. Its first row must be a "
+                    "header that includes question."
+                ),
             )
         # DictReader rows are numbered from 2 if we count the header as
         # row 1, which matches what an operator sees in Excel.
